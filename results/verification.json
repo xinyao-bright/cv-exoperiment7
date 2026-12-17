@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "checks": [
+    "原始 IDX 标签与分层划分",
+    "训练与验证无重叠",
+    "验证损失选模",
+    "从 logits 独立重算交叉熵与预测指标",
+    "CSV、混淆矩阵与分类别指标",
+    "模型尺寸",
+    "Notebook 源码、运行输出与六张图片",
+    "README 本地链接"
+  ],
+  "sample_counts": {
+    "train": 600,
+    "validation": 200,
+    "test": 1000
+  },
+  "groups": [
+    {
+      "key": "pretrained",
+      "best_epoch": 4,
+      "accuracy": 0.841,
+      "test_loss": 0.49654174959659575,
+      "macro_f1": 0.84058109348803
+    },
+    {
+      "key": "random",
+      "best_epoch": 10,
+      "accuracy": 0.778,
+      "test_loss": 0.7286855282783509,
+      "macro_f1": 0.7775227031786891
+    }
+  ],
+  "sha256": {
+    "results/summary.json": "e28b907b2973eef6053d053db920c176cd28439989f826f7d62b1a9a637ea806",
+    "results/history.csv": "fbb85761717a089128de2e538b7369bd1a68d5c35195ffbe49d2849cf9e6311f",
+    "results/predictions.csv": "1fd0cc5176cb84138e558a0e51ec64d142868cdd43c616feb76ec3e60624fd34",
+    "results/per_class.csv": "68e713d61ad2d2270232fe4da607b8fcd08b75405886fd1e79b8469b2eaf1798",
+    "results/split_indices.npz": "41a3f0a9328d82deea1e36223d7c5eff3099cfb14a009dcc3ee19b206509c392",
+    "results/model_structure.json": "cc1cae1529f696cb98ba3bdd27cdecf03654b871d1965550db5d4c5c92951c51",
+    "experiment7.ipynb": "43ec4f1cd73bf807754b26aac6b8fe0d02eb8b971322ea6ae918c41832768202",
+    "README.md": "f00ffd9534143fd213df6677aac161f9197f4fbd2b6cc45cd4019253c96fa34c",
+    "resnet_experiment.py": "09a6fb3527409eb959c042da25cef601f73f581d5e4d53677a458472ba65ccdb",
+    "verify_results.py": "31038da2a47c748fc703887920f944ce9a5b97c714bbe9d73bb71352037ef791",
+    "results/logits_pretrained.npz": "a6fab3e53499e1663b0b7cc98902769891a0dc8d0930630bfeb63a81f1ac090b",
+    "results/confusion_pretrained.csv": "924fdd78f4f5f9f5cb8fbc853aedebc274ffbb46d7c153b87074d7763812b244",
+    "results/logits_random.npz": "8251bd1f6d041c05ee894d8201da3f0301829da029ce4de7da40bb3732a31d5b",
+    "results/confusion_random.csv": "cb6e905d86697f2fb534154ef35f2ad5bae4503ce4eead1d03cc60511f3c2564",
+    "results/figures/samples.png": "34a1542521de8fddb98344519b1267d3713efe4c0e942bced47724d31ac25a33",
+    "results/figures/residual_block.png": "a9398dc00583dba8d401151edbf2df47db3270d3bc05dd9969e1e48eeff89d2c",
+    "results/figures/curves.png": "cc88bc57d71a2f1165b77455fba266b402741e25b7f2157ab08cb0ae29812599",
+    "results/figures/confusion.png": "8786f424ffe21da54e7229d497fc26f863939a68916a041fa405b3d7c9c36fec",
+    "results/figures/errors.png": "aef4ee062a4a763fc1b44a3d982c6900d3fe412fb66fc5b332af3341c30b4a48",
+    "results/figures/comparison.png": "34e124383d85c32e455d119718ce13a7f27f2c0998e848f4790e7b4bcf0ce8e0"
+  }
+}

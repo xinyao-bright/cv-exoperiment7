@@ -1,0 +1,72 @@
+{
+  "config": {
+    "seed": 42,
+    "batch_size": 16,
+    "epochs": 10,
+    "lr": 0.0001,
+    "train_samples": 600,
+    "validation_samples": 200,
+    "test_samples": 1000,
+    "optimizer": "Adam",
+    "selection": "验证集交叉熵最小的轮次",
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "train_all_parameters": true,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "environment": {
+    "python": "3.13.7",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "numpy": "2.4.1",
+    "device": "cpu",
+    "threads": 4,
+    "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "split_sha256": "df23aa09ea96f6cbeab45e0a64b9d0ae233b36fa01062ef78a021938f6d14c61"
+  },
+  "groups": [
+    {
+      "key": "pretrained",
+      "name": "预训练微调",
+      "pretrained": true,
+      "best_epoch": 4,
+      "best_val_loss": 0.4387262071669102,
+      "test_loss": 0.49654174959659575,
+      "accuracy": 0.841,
+      "correct": 841,
+      "errors": 159,
+      "macro_f1": 0.84058109348803,
+      "parameters": 11181642,
+      "trainable_parameters": 11181642,
+      "seconds": 532.3706402999999
+    },
+    {
+      "key": "random",
+      "name": "随机初始化",
+      "pretrained": false,
+      "best_epoch": 10,
+      "best_val_loss": 0.6958960652351379,
+      "test_loss": 0.7286855282783509,
+      "accuracy": 0.778,
+      "correct": 778,
+      "errors": 222,
+      "macro_f1": 0.7775227031786891,
+      "parameters": 11181642,
+      "trainable_parameters": 11181642,
+      "seconds": 373.96988340000007
+    }
+  ]
+}
